@@ -21,7 +21,7 @@ BinPBO.exe "%SOURCE_DIR%" "%PBO_DESTINATION_DIR%" -PACK
 
 # Server
 
-## Make host.sh
+## Create MissionServer.sh
 
 ```bash
 #!/bin/sh
