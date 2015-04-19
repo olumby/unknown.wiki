@@ -3,7 +3,7 @@
 ## Create MakePBO.bat
 
 ```bat
-SET "PBO_DESTINATION_DIR=%USERPROFILE%\Documents\Arma 3 - Other       Profiles\CmdSft\missions\Unknown.Kunduz\build"
+SET "PBO_DESTINATION_DIR=%USERPROFILE%\Documents\Arma 3 - Other Profiles\<username>\missions\<mission-folder>\build"
 SET "SOURCE_DIR=%USERPROFILE%\Documents\Arma 3 - Other Profiles\<username>\missions\<mission-folder>"
 
 cd C:\Program Files (x86)\Bohemia Interactive\Tools\BinPBO Personal Edition
